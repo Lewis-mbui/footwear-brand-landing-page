@@ -4,6 +4,7 @@ interface Props {
   backgroundColor?: string;
   textColor?: string;
   borderColor?: string;
+  fullWidth?: boolean;
 }
 
 const Button = ({
@@ -12,6 +13,7 @@ const Button = ({
   backgroundColor,
   textColor,
   borderColor,
+  fullWidth = false,
 }: Props) => {
   return (
     <button
@@ -26,7 +28,8 @@ const Button = ({
         font-montserrat 
         text-lg 
         leading-none 
-        rounded-full 
+        rounded-full
+        ${fullWidth ? "w-full" : ""} 
         ${backgroundColor || "bg-coral-red"} 
         ${textColor || "text-white"}
         ${borderColor || "border-coral-red"}
