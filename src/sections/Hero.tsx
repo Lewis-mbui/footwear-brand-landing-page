@@ -11,7 +11,7 @@ const Hero = () => {
   return (
     <section
       id="home"
-      className="w-full border-2 flex flex-col xl:flex-row justify-center min-h-screen gap-10 max-container border-green-500 p-2"
+      className="w-full flex flex-col xl:flex-row justify-center min-h-screen gap-10 max-container p-2"
     >
       <div className="relative xl:w-2/5 flex flex-col justify-center items-start w-full max-xl:padding-x pt-28">
         <p className="text-xl font-montserrat text-coral-red">
@@ -48,7 +48,7 @@ const Hero = () => {
           height={500}
           className="object-contain relative z-10"
         />
-        <div className="outline-5 outline-pink-500 flex sm:gap-6 gap-4 absolute bottom-[-5%] sm:left-[10%] max-sm:px-6">
+        <div className="flex sm:gap-6 gap-4 absolute bottom-[-5%] sm:left-[10%] max-sm:px-6">
           {shoes.map((shoe) => (
             <div key={shoe.bigShoe}>
               <ShoeCard
